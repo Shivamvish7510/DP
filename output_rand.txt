@@ -1,0 +1,6 @@
+PS C:\Users\shiv\Desktop\sem V\dp\practical> python -u "c:\Users\shiv\Desktop\sem V\dp\practical\random_pss.py"
+kite-panda-dog-apple
+
+# info: words chosen: 4, vocab size: 20
+# info: approx entropy: 17.3 bits (higher is better)
+# tip: use at least 3-4 words from a large vocabulary OR add extra entropy (digits/symbols).

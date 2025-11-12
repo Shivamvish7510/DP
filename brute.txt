@@ -1,0 +1,12 @@
+[12,500,000] attempts, elapsed 1.9s, rate 6627309.8 attempts/s — current guess (len 4): 'ZAX3'
+[13,000,000] attempts, elapsed 2.0s, rate 6609209.5 attempts/s — current guess (len 4): '1G2z'
+[13,500,000] attempts, elapsed 2.1s, rate 6575446.6 attempts/s — current guess (len 4): '3M65'
+[14,000,000] attempts, elapsed 2.1s, rate 6566047.6 attempts/s — current guess (len 4): '5TbB'
+[14,500,000] attempts, elapsed 2.2s, rate 6569575.1 attempts/s — current guess (len 4): '7Zf7'
+[15,000,000] attempts, elapsed 2.3s, rate 6515234.8 attempts/s — current guess (len 4): '95kD'
+[15,500,000] attempts, elapsed 2.4s, rate 6339953.2 attempts/s — current guess (len 5): 'acbo9'
+
+Password cracked!
+Password: 'admin'
+Attempts: 15,780,192
+Elapsed time: 2.50 seconds
