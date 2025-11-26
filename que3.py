@@ -14,3 +14,11 @@ hashed_password = create_hash_256(password)
 print("The hashed password is:", hashed_password)
 
 # Output: The hashed password is: <hashed_value>
+
+
+# def hash_pass(passw):
+#     return (hashlib.sha256(passw.encode("utf-8"))).hexdigest()
+
+# password = input("Enter your password: ")
+# hashed_password = hash_pass(password)   
+# print("The hashed password is:", hashed_password)
